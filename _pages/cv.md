@@ -1,74 +1,40 @@
 ---
 layout: default
-title: <Your Name> - Curriculum Vitae
+title: Mattew Anazco - Curriculum Vitae
 permalink: /cv/
 ---
 ## Curriculum Vitae
 
-[Download my CV]({{ "/assets/CV.pdf" | relative_url }}) in PDF format.
-
-
-**Email:** [netID@cornell.edu](mailto:netID@cornell.edu) | | | **Phone:** +123 456 7890
-
----
-
-#### Objective
-Aspiring engineering student with a strong foundation in.... Passionate about ... and eager to apply my knowledge in real-world applications.
-
----
-
 #### Education
 - **Cornell University**  
-  *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  GPA: 3.8/4.0 | Graduation: Month, Year
-
-- **[High School Name]**  
-  *High School Diploma*  
-  Graduation: [Month, Year]
+  *Bachelor of Science in Mechanical Engineering*
 
 ---
 
-#### Skills
-- **Software:** Autodesk Fusion 360, SolidWorks, ANSYS  
-- **Programming:** Python, MATLAB  
-- **Tools:** 3D Printing, Laser Cutting  
+#### Leadership and Experience
+- **Combat Robotics @ Cornell, Co-Lead**  
+  One of two team leads of a student combat robotics team of about 50 members.
+
+- **Cornell Engineering, Project Teams Operations Assistant**  
+  Coordinated space and scheduling across student project teams and helped the engineering workspace recover after a flood.
 
 ---
 
 #### Projects
-- **[Project Title]**:  
-  *[Short Description]*  
-  - Key Achievement 1  
-  - Key Achievement 2  
+- **[Safe Enough for Whom? An Ethical Analysis of the Boeing 737 MAX]({{ "/projects/2026-mae4300-boeing-737-max-ethics/" | relative_url }})**  
+  *MAE 4300.* Applied the Luegenbiehl framework and ASME Code of Ethics to the MCAS design, disclosure, and certification decisions.
 
-- **[Project Title]**:  
-  *[Short Description]*  
-  - Key Achievement 1  
-  - Key Achievement 2  
+- **[Planetary Cruise Control: Feedback Control of Stratospheric Aerosol Injection]({{ "/projects/2026-mae3260-stratospheric-aerosol-control/" | relative_url }})**  
+  *MAE 3260.* Built a state space climate model from published parameters and designed a PI controller that holds temperature within about 0.1 K of a target.
 
----
+- **[Torque Wrench Design and Analysis]({{ "/projects/2025-torque_wrench_design/" | relative_url }})**  
+  *Mechanics of Materials.* Sized a torque wrench for 600 in lbf with hand calculations, modeled it in Fusion 360, and verified it in ANSYS.
 
-#### Work Experience
-- **[Company Name] - Intern**  
-  [Month, Year] - [Month, Year]  
-  - Responsibility 1  
-  - Responsibility 2  
+- **[Propane Camp Stove Dissection]({{ "/projects/2025-fluid-mechanical-design/" | relative_url }})**  
+  *Fluid Mechanics.* Team teardown and nozzle flow analysis of a propane stove.
 
 ---
 
-#### Achievements & Certifications
-- [Certification Name], [Issuing Organization], [Year]  
-- [Achievement Name], [Competition/Event], [Year]  
-
----
-
-#### Extracurricular Activities
-- Member of [Club/Organization Name]  
-- Volunteer for [Event/Organization Name]  
-
----
-
-#### References
-Available upon request.
-
----
+#### Skills
+- **Software:** Autodesk Fusion 360, ANSYS
+- **Analysis:** State space modeling, feedback control design, mechanics of materials, fluid mechanics

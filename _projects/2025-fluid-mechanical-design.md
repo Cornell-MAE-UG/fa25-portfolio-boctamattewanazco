@@ -2,7 +2,7 @@
 layout: project
 title: Propane Camp Stove Dissection
 description: Took apart and analyzed a camping stove
-technologies: [N/A]
+technologies: [Nozzle Flow Analysis, Technical Communication, Video]
 image: /assets/images/propane_stove.jpg
 ---
 
@@ -12,7 +12,7 @@ I worked on this assignment with Kevin Sturm, Manuely Feliz Portes, and Castiel 
 
 <a href="https://youtu.be/lzI_s_GJoqY?si=xMayoWsWDQtT-59w" target="_blank">
   <img
-    src="https://youtu.be/lzI_s_GJoqY?si=xMayoWsWDQtT-59w/hqdefault.jpg"
+    src="https://img.youtube.com/vi/lzI_s_GJoqY/hqdefault.jpg"
     alt="Project video thumbnail"
     style="max-width:100%; height:auto;">
 </a>
